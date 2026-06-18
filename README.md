@@ -1,2 +1,19 @@
-# Spacestacktitan-
-A fundraising platform dedicated to supporting the poor, sick, and homeless. We are coding a seamless, secure way to deliver aid directly to vulnerable communities. If you believe technology should serve humanity, consider sponsoring this project. Every contribution helps us build a brighter, more supportive future. 🌍✨
+# SpaceStack Titan — Fundraising Website
+
+A complete, production-ready fundraising platform for SpaceStack Titan, built with Node.js + Express. Features Paystack payment integration, SQLite donation storage, and one-click deployment to Render.
+
+---
+
+## 🚀 Quick Start (Local Development)
+
+### Prerequisites
+- Node.js 18 or higher
+- npm 9+
+- A [Paystack](https://paystack.com) account (free)
+
+### 1. Clone & install
+
+```bash
+git clone <your-repo-url>
+cd spacestacktitan
+npm install
